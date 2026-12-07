@@ -1,0 +1,5 @@
+logic_style,power_uW,sum_delay_ns,carry_delay_ps,sum_pdp_fJ,carry_pdp_fJ
+CMOS,34.68,8.06,184.7,279.52,6.405
+ECRL,41.53,5.14,153.2,213.46,6.362
+PFAL,20.74,3.72,56.4,77.152,1.169
+2N-2N2P,29.44,6.57,81.12,193.4,2.388
