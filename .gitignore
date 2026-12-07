@@ -1,0 +1,25 @@
+# Cadence Virtuoso / Spectre generated simulation output
+psf/
+psfbin/
+psfasc/
+simulation/
+*.raw
+*.log
+CDS.log*
+*.cdslck
+*.cdslck.*
+
+# Local technology / design databases (do not publish licensed material)
+PDK/
+pdk/
+*.oa
+cds.lib
+lib.defs
+
+# Operating system and editor metadata
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.bak
